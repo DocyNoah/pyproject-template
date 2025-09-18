@@ -9,6 +9,10 @@ description = "YOUR_PACKAGE_DESCRIPTION"  # Type your package description
 requires-python = ">= 3.11"  # Type your Python version
 license = { file = "LICENSE" }
 dependencies = [  # Type your dependencies
+    "torch",
+    "torchvision",
+    "matplotlib",
+    "numpy",
     "gymnasium",
     "tensorboard",
     "wandb",
